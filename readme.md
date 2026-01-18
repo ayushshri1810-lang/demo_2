@@ -35,7 +35,7 @@ Before contributing, make sure you know:
 
 * Basic Git commands (`clone`, `add`, `commit`, `push`)
 * How GitHub works
-* Any one programming language (JavaScript / Python / C++ etc.)
+* Any one programming language (JavaScript / Python / C++ /java etc.)
 
 ---
 
